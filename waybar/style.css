@@ -1,47 +1,4 @@
-/* Colors (gruvbox) */
-/*
- @ *define-color black	#282828;
- @define-color red	#cc241d;
- @define-color green	#98971a;
- @define-color yellow	#d79921;
- @define-color blue	#458588;
- @define-color purple	#b16286;
- @define-color aqua	#689d6a;
- @define-color gray	#a89984;
- @define-color brgray	#928374;
- @define-color brred	#fb4934;
- @define-color brgreen	#b8bb26;
- @define-color bryellow	#fabd2f;
- @define-color brblue	#83a598;
- @define-color brpurple	#d3869b;
- @define-color braqua	#8ec07c;
- @define-color white	#ebdbb2;
- @define-color bg2	#504945;
- */
-
-/* Colors (dracula) */
-@define-color background	rgba(20, 20, 20, 0.3);
-@define-color orange	#ffb86c;
-@define-color gray	#44475a;
-@define-color black #21222c;
-@define-color red	#bd0a0d;
-@define-color green	#50fa7b;
-@define-color yellow	#E3C809;
-@define-color cyan	#8be9fd;
-@define-color blue	#1B61E3;
-@define-color darkBlue	#0A49A1;
-@define-color purple	#bd93f9;
-@define-color pink	#ff79c6;
-@define-color white #ffffff;
-@define-color red-gray #ff6e6e;
-@define-color brgreen #69ff94;
-@define-color bryellow #ffffa5;
-@define-color brcyan #a4ffff;
-@define-color blue-gray #6272a4;
-@define-color brpurple #d6acff;
-@define-color brpink #ff92df;
-
-@define-color arch_blue #89b4fa;
+@import "theme-colors.css";
 
 /*colores tema NERO*/
 /*WORKSPACE*/
@@ -142,6 +99,8 @@ tooltip label{
 }
 
 #custom-rofi,
+#custom-theme,
+#custom-hide,
 #custom-notify,
 #custom-lock_screen,
 #custom-power,
@@ -261,6 +220,22 @@ background: @blue;
 padding: 0px 17px 0px 12px;
 border-radius: 15px;
 margin: 2px 20px 2px 0px;
+}
+
+#custom-theme {
+color: @white;
+background: @purple;
+padding: 0px 12px;
+border-radius: 15px;
+margin: 2px 5px;
+}
+
+#custom-hide {
+color: @white;
+background: @green;
+padding: 0px 12px;
+border-radius: 15px;
+margin: 2px 5px;
 }
 
 #custom-notify {

@@ -15,4 +15,4 @@
 
 /* Import color-scheme from `colors` directory */
 
-@import "~/.config/rofi/PLANTILLAS/colors/nero.rasi"
+@import "~/.config/rofi/themes/current-colors.rasi"

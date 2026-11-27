@@ -1,0 +1,20 @@
+{
+    "name": "waybar-reveal",
+    "layer": "top",
+    "position": "top",
+    "on-sigusr1": "toggle",
+    "width": 54,
+    "height": 26,
+    "exclusive": false,
+    "passthrough": false,
+    "gtk-layer-shell": true,
+    "start_hidden": true,
+    "modules-center": ["custom/show"],
+
+    "custom/show": {
+        "format": "⌄",
+        "tooltip": true,
+        "tooltip-format": "Mostrar Waybar",
+        "on-click": "/home/alday/.config/waybar/scripts/autohide.sh show"
+    }
+}

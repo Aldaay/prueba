@@ -1,6 +1,6 @@
 #!/bin/sh
 
-# Power menu script using tofi
+# Power menu script using Rofi
 
 CHOSEN=$(printf "\n\n\n" | rofi -dmenu -i -theme powermenu-2)
 

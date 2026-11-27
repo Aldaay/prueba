@@ -1,0 +1,23 @@
+@import "theme-colors.css";
+
+* {
+    border: none;
+    font-family: sans-serif;
+    font-size: 18px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+#custom-show {
+    color: @foreground;
+    background: @background;
+    padding: 0px 16px 3px;
+    border-radius: 0px 0px 12px 12px;
+}
+
+#custom-show:hover {
+    background: @green;
+}

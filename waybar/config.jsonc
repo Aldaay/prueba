@@ -1,6 +1,7 @@
 {
     "layer": "top",
     "position": "top",
+    "on-sigusr1": "toggle",
     "mod": "dock",
     "exclusive": true,
     "passthrough": false,
@@ -11,6 +12,8 @@
 
     "modules-left": [
         "custom/rofi",
+        "custom/theme",
+        "custom/hide",
         "custom/weather",
         "custom/khorshididate",
         "wlr/taskbar",
@@ -47,6 +50,20 @@
         "format": "",
         "on-click": "rofi -show drun -show-icons -b",
         "tooltip": false
+    },
+
+    "custom/theme": {
+        "format": "󰏘",
+        "tooltip": true,
+        "tooltip-format": "Cambiar fondo y colores",
+        "on-click": "python3 /home/alday/.config/waybar/scripts/theme-selector.py"
+    },
+
+    "custom/hide": {
+        "format": "󰁞",
+        "tooltip": true,
+        "tooltip-format": "Ocultar Waybar",
+        "on-click": "/home/alday/.config/waybar/scripts/autohide.sh hide"
     },
 
     "custom/power": {
@@ -118,7 +135,7 @@
         "interval": 30,
         //"format-alt": " ",
         //"format-alt-click": "click-right",
-        "format": "  {}%",
+        "format": "  {}%",
         "max-length": 10,
         "tooltip": true,
         "tooltip-format": "{used:0.1f}GB",

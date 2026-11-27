@@ -41,3 +41,16 @@ sudo pacman -S gnome-font-viewer
 
 //Cualquier terminal para nautilus
 yay -S nautilus-open-any-terminal
+
+//Selector de apariencia en Waybar:
+// - El icono de paleta permite cambiar los colores (Nero, Dracula, Nord o Wired).
+// - Desde "Fondo de pantalla" puedes elegir una imagen para cada monitor.
+// - Los fondos se buscan en ~/Pictures/Wallpapers.
+
+// Ocultar y mostrar Waybar:
+// - El botón con forma de chevrón en la barra la oculta.
+// - edge-reveal.py vigila la posición del cursor; al llegar al centro
+//   del borde superior aparece una flecha pequeña.
+// - Haz clic en la flecha para mostrar Waybar otra vez.
+// - autohide.sh controla el cambio; reveal-config.jsonc y reveal-style.css
+//   configuran la flecha. También puedes ejecutar autohide.sh show para recuperarla.
